@@ -1,0 +1,21 @@
+{
+  "name": "isaac-claude-skills",
+  "owner": {
+    "name": "Isaac Gemal"
+  },
+  "metadata": {
+    "description": "Community Claude Code skills by Isaac Gemal",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "security",
+      "description": "Security-focused skills for auditing supply chain attacks and dependency vulnerabilities",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/supply-chain-audit"
+      ]
+    }
+  ]
+}
